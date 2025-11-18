@@ -1,0 +1,9 @@
+Olá <%= @appointment.user.name %>,
+
+Seu agendamento foi confirmado!
+
+Serviço: <%= @appointment.service&.name || 'N/A' %>
+Data/Hora: <%= @appointment.start_at.in_time_zone(@appointment.timezone || 'UTC').strftime('%d/%m/%Y %H:%M') %>
+
+Obrigado,
+Equipe

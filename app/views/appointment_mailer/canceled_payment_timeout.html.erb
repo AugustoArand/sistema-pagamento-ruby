@@ -1,0 +1,8 @@
+<p>Olá <strong><%= @appointment.user.name %></strong>,</p>
+<p>Seu agendamento foi <strong>cancelado</strong> por falta de pagamento.</p>
+<ul>
+  <li>Serviço: <%= @appointment.service&.name || 'N/A' %></li>
+  <li>Data/Hora: <%= @appointment.start_at.in_time_zone(@appointment.timezone || 'UTC').strftime('%d/%m/%Y %H:%M') %></li>
+</ul>
+<p>Se acha que houve um engano, entre em contato com a barbearia.</p>
+<p>Atenciosamente,<br/>Equipe</p>

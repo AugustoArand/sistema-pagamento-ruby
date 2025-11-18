@@ -1,0 +1,11 @@
+Olá <%= @appointment.user.name %>,
+
+Seu agendamento foi cancelado por falta de pagamento.
+
+Serviço: <%= @appointment.service&.name || 'N/A' %>
+Data/Hora: <%= @appointment.start_at.in_time_zone(@appointment.timezone || 'UTC').strftime('%d/%m/%Y %H:%M') %>
+
+Se acha que houve um engano, entre em contato com a barbearia.
+
+Atenciosamente,
+Equipe
